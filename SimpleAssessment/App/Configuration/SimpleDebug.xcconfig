@@ -1,0 +1,13 @@
+//
+//  SimpleRelease.xcconfig
+//  SimpleAssessment
+//
+//  Created by Jo on 12/7/26.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://developer.apple.com/documentation/xcode/adding-a-build-configuration-file-to-your-project
+
+
+API_URL                             = https:/$()/raw.githubusercontent.com/jothimariyappan/VehicleMockAPI/main
+
