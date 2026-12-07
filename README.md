@@ -4,11 +4,23 @@ A SwiftUI iOS application that displays electric vehicle information, including 
 
 ## 1. Project Requirements to Run
 
-- macOS with Xcode installed.
-- An iOS Simulator or a physical iPhone.
+The project was configured and verified with the following development environment:
+
+| Requirement | Version |
+|---|---|
+| Xcode | 26.6 (Build 17F113) |
+| Swift compiler | 6.3.3 |
+| Swift language mode | 5.0 |
+| Minimum iOS deployment target | iOS 26.0 |
+
+Additional requirements:
+
+- macOS compatible with Xcode 26.6.
+- An iPhone running iOS 26.0 or later, or an iOS 26.0+ Simulator.
 - Git.
 - Internet connection to load vehicle data from the mock API.
-- Set the iOS deployment target according to the project’s `IPHONEOS_DEPLOYMENT_TARGET` build setting.
+
+> **Note:** Swift compiler version and Swift language mode are different. This project uses the Swift 6.3.3 compiler with Swift language mode set to 5.0.
 
 ## 2. Mock API
 
