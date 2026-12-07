@@ -94,3 +94,27 @@ The project includes:
 - `SimpleRelease.xcconfig` for Release builds.
 
 The shared scheme uses Debug for Run and Test, and Release for Profile and Archive.
+
+
+## 6. App Screenshots
+
+### Light Mode
+
+| Vehicle List | Vehicle Details |
+|---|---|
+| ![Vehicle List](SimpleAssessment/Demo/Screenshots/VehiclesList.png) | ![Vehicle Details](SimpleAssessment/Demo/Screenshots/VehicleDetails.png) |
+
+### Dark Mode
+
+| Vehicle List | Vehicle Details |
+|---|---|
+| ![Vehicle List Dark](SimpleAssessment/Demo/Screenshots/VehicleListDark.PNG) | ![Vehicle Details Dark](SimpleAssessment/Demo/Screenshots/VehicleDetailsDark.PNG) |
+
+## App Demo
+
+Watch the application demo:
+
+[![App Demo](SimpleAssessment/Demo/Screenshots/VehiclesList.png)](SimpleAssessment/Demo/Videos/Appvideo.mp4)
+
+[Click here to watch the demo video](SimpleAssessment/Demo/Videos/Appvideo.mp4)
+
