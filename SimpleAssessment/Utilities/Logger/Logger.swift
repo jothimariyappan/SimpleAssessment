@@ -7,7 +7,7 @@
 
 
 import OSLog
-typealias OSLogger = os.Logger
+
 public struct Logger {
     
     // MARK: - Log Levels
@@ -19,7 +19,7 @@ public struct Logger {
         case console = "🟠🟠🟠 CONSOLE"
         case Api = "📶📶📶 API"
     }
-    private static let mainTag = "Friska.AI"
+    private static let mainTag = "simple"
     private static let logQueue = DispatchQueue(label: "com.simple.logger", qos: .background, attributes: .concurrent)
 
     
