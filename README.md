@@ -100,21 +100,19 @@ The shared scheme uses Debug for Run and Test, and Release for Profile and Archi
 
 ### Light Mode
 
-| Vehicle List | Vehicle Details |
-|---|---|
-| ![Vehicle List](SimpleAssessment/Demo/Screenshots/VehiclesList.png) | ![Vehicle Details](SimpleAssessment/Demo/Screenshots/VehicleDetails.png) |
+![Vehicle List - Light Mode](SimpleAssessment/Demo/Screenshots/VehiclesList.png)
+
+![Vehicle Details - Light Mode](SimpleAssessment/Demo/Screenshots/VehicleDetails.png)
 
 ### Dark Mode
 
-| Vehicle List | Vehicle Details |
-|---|---|
-| ![Vehicle List Dark](SimpleAssessment/Demo/Screenshots/VehicleListDark.PNG) | ![Vehicle Details Dark](SimpleAssessment/Demo/Screenshots/VehicleDetailsDark.PNG) |
+![Vehicle List - Dark Mode](SimpleAssessment/Demo/Screenshots/VehicleListDark.PNG)
 
-## App Demo
+![Vehicle Details - Dark Mode](SimpleAssessment/Demo/Screenshots/VehicleDetailsDark.PNG)
 
-Watch the application demo:
+## 7. App Demo
 
-[![App Demo](SimpleAssessment/Demo/Screenshots/VehiclesList.png)](SimpleAssessment/Demo/Videos/Appvideo.mp4)
+[▶ Watch the App Demo](SimpleAssessment/Demo/Videos/Appvideo.mp4)
 
-[Click here to watch the demo video](SimpleAssessment/Demo/Videos/Appvideo.mp4)
+
 
